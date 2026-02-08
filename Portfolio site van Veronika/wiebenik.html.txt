@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wie ben ik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Portfolio van Veronika</h1>
+</header>
+
+<nav>
+    <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="wiebenik.html" target="_blank">Wie ben ik</a></li>
+        <li><a href="watkanik.html" target="_blank">Wat kan ik</a></li>
+        <li><a href="watwil ik.html" target="_blank">Wat ik wil</a></li>
+    </ul>
+</nav>
+
+<main>
+    <h2>Wie ben ik</h2>
+    <p>
+    Mijn naam is Veronika. In het Oekraïens wordt mijn naam uitgesproken als Veroníka, in het Engels meestal als Verónika, en in het Nederlands lezen sommige mensen het als Feronika. Die laatste uitspraak vind ik eerlijk gezegd het minst prettig, maar ik ben er inmiddels aan gewend. Mijn achternaam is Sjtsjoeka. In het Nederlands zou dat vertaald worden als snoek. Ik ben erg trots op mijn achternaam, maar helaas begrijpen alleen Oekraïners direct wat het betekent. Mijn patroniem is Valentynivna. In Oekraïne betekent dit dat je achternaam van je vader is afgeleid; het is een officieel onderdeel van je naam en wordt vaak in formele situaties gebruikt.
+    </p>
+    <img src="images/hobby.jpg" alt="Mijn hobby" width="300">
+</main>
+
+<footer>
+    <p>© 2026 Veronika</p>
+</footer>
+
+</body>
+</html>
+
+
